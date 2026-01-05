@@ -1,2 +1,16 @@
-# student-tech-dashboard
-A web app to track assignments and study hours
+# Student Tech Dashboard
+
+A simple web app to help students track assignments and study hours.
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+
+## Features
+- Track assignments
+- Log study hours
+- Clean student-friendly UI
+
+## Status
+Work in progress 🚧
